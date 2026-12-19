@@ -1,0 +1,12 @@
+node_modules/
+playwright-report/
+test-results/
+coverage/
+.env
+.env.*
+*.log
+.claude/
+docs/superpowers/
+skeye-*.json
+Thumbs.db
+.DS_Store

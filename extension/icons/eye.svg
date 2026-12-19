@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <radialGradient id="night" cx="55%" cy="43%" r="69%">
+      <stop stop-color="#222b55"/>
+      <stop offset="1" stop-color="#090c16"/>
+    </radialGradient>
+    <linearGradient id="iris" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#e3d9ff"/>
+      <stop offset="1" stop-color="#6de6ed"/>
+    </linearGradient>
+  </defs>
+  <rect x="3" y="3" width="122" height="122" rx="30" fill="url(#night)" stroke="#49557a" stroke-width="3"/>
+  <path d="M17 64Q64 12 111 64Q64 116 17 64Z" fill="#0c1020" stroke="url(#iris)" stroke-width="6" stroke-linejoin="round"/>
+  <circle cx="64" cy="64" r="17" fill="url(#iris)"/>
+  <circle cx="64" cy="64" r="8" fill="#11182e"/>
+  <circle cx="69" cy="59" r="3.3" fill="#fff"/>
+</svg>

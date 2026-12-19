@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Skeye</title>
+<link rel="icon" type="image/svg+xml" href="icons/eye.svg">
+<link rel="stylesheet" href="ui.css">
+</head>
+<body class="dash">
+<aside>
+  <div class="brand"><img src="icons/48.png" alt=""><div><b>Skeye</b><small>v1.0.0 · local only</small></div></div>
+  <nav>
+    <button data-view="overview">Overview</button>
+    <button data-view="lab">Laboratory</button>
+    <button data-view="sites">Site rules</button>
+    <button data-view="reports">Reports</button>
+  </nav>
+  <p class="muted foot">No telemetry and no network requests. Everything stays in this browser profile.</p>
+</aside>
+<main id="main"></main>
+<script src="persona/mac-chrome.js"></script>
+<script src="persona/linux-firefox.js"></script>
+<script src="persona/mac-safari.js"></script>
+<script src="common.js"></script>
+<script src="fp.js"></script>
+<script src="dashboard.js"></script>
+</body>
+</html>
